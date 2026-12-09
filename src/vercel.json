@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://SEU-SERVIDOR.onrender.com/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://sistema-de-ponto-mixponto.onrender.com/api/:path*" }
   ]
 }
